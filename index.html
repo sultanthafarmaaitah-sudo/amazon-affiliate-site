@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Smart Picks | Honest Tech Finds</title>
+  <title>Smart Picks | Honest Tech & Desk Gear</title>
   <style>
     body {
       margin: 0;
@@ -15,24 +15,23 @@
       background: white;
       padding: 20px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      text-align: center;
     }
-    header h1 {
-      margin: 0;
-    }
-    main {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
+    header h1 { margin: 0; font-size: 2em; }
+    main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
     .product {
       background: white;
       padding: 20px;
       border-radius: 12px;
       margin-bottom: 20px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
     }
-    .product h3 {
-      margin-top: 0;
-    }
+    .product img { width: 150px; border-radius: 12px; }
+    .product-content { flex: 1; }
+    .product h3 { margin-top: 0; }
     .btn {
       display: inline-block;
       margin-top: 10px;
@@ -48,37 +47,59 @@
       color: #555;
       margin: 40px 0;
     }
+    @media (max-width: 600px) {
+      .product { flex-direction: column; text-align: center; }
+      .product img { width: 100%; max-width: 200px; }
+    }
   </style>
 </head>
 <body>
 
 <header>
   <h1>Smart Picks</h1>
-  <p>Clean, honest recommendations</p>
+  <p>Clean, honest tech & desk gear recommendations</p>
 </header>
 
 <main>
-  <h2>Top Tech Picks</h2>
+  <h2>Top Tech & Desk Gear Picks</h2>
 
   <div class="product">
-    <h3>Wireless Earbuds</h3>
-    <p>Great sound, long battery life, perfect for daily use.</p>
-    <a class="btn" href="#">View on Amazon</a>
+    <img src="https://m.media-amazon.com/images/I/61ZtE+QkpUL._AC_SL1500_.jpg" alt="Wireless Earbuds">
+    <div class="product-content">
+      <h3>Wireless Earbuds</h3>
+      <p>High-quality sound, long battery life, perfect for work and music on-the-go.</p>
+      <a class="btn" href="#" target="_blank">View on Amazon</a>
+    </div>
   </div>
 
   <div class="product">
-    <h3>Desk LED Light</h3>
-    <p>Improves focus and looks clean on any setup.</p>
-    <a class="btn" href="#">View on Amazon</a>
+    <img src="https://m.media-amazon.com/images/I/61e1Xq3k4uL._AC_SL1500_.jpg" alt="LED Desk Lamp">
+    <div class="product-content">
+      <h3>LED Desk Lamp</h3>
+      <p>Adjustable brightness, sleek design, perfect for productivity and study sessions.</p>
+      <a class="btn" href="#" target="_blank">View on Amazon</a>
+    </div>
   </div>
 
   <div class="product">
-    <h3>Laptop Stand</h3>
-    <p>Better posture, better airflow, cleaner desk.</p>
-    <a class="btn" href="#">View on Amazon</a>
+    <img src="https://m.media-amazon.com/images/I/61+4EX-lZpL._AC_SL1500_.jpg" alt="Laptop Stand">
+    <div class="product-content">
+      <h3>Laptop Stand</h3>
+      <p>Ergonomic design improves posture and airflow for your laptop setup.</p>
+      <a class="btn" href="#" target="_blank">View on Amazon</a>
+    </div>
   </div>
 
-  <p><strong>Disclosure:</strong> This site contains affiliate links. We may earn a commission at no extra cost to you.</p>
+  <div class="product">
+    <img src="https://m.media-amazon.com/images/I/61G+7+3jV6L._AC_SL1500_.jpg" alt="Wireless Mouse">
+    <div class="product-content">
+      <h3>Wireless Mouse</h3>
+      <p>Responsive, comfortable, and perfect for long work or gaming sessions.</p>
+      <a class="btn" href="#" target="_blank">View on Amazon</a>
+    </div>
+  </div>
+
+  <p><strong>Disclosure:</strong> Some links on this site are affiliate links. We may earn a commission at no extra cost to you.</p>
 </main>
 
 <footer>
@@ -87,3 +108,4 @@
 
 </body>
 </html>
+
